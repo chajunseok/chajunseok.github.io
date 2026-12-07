@@ -1,6 +1,6 @@
 {
   "app": {
-    "title": "Junseok Cha | Frontend Developer",
+    "title": "Junseok Cha | Web Developer",
     "name": "Junseok Cha"
   },
   "nav": {
@@ -18,7 +18,7 @@
     "loadFailed": "Couldn't load this page. Please refresh."
   },
   "home": {
-    "role": "A frontend developer building admin consoles and dashboards for financial IT software.",
+    "role": "A web developer who started in frontend and now builds the backend APIs too.",
     "ctaProjects": "View projects",
     "ctaContact": "Get in touch",
     "about": "About",
