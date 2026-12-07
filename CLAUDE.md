@@ -113,6 +113,7 @@ src/
 ## 6. Git · 명령
 
 커밋: `<type>: <subject>` — feat / fix / design / style / refactor / remove / docs / test / chore.
+커밋 메시지·PR 본문에 Claude 관련 문구(`Co-Authored-By: Claude`, `Claude-Session`, "Generated with Claude Code" 등)를 넣지 않는다.
 Pre-commit: lint-staged(eslint --fix + prettier). Pre-push: typecheck + test.
 
 ```bash
