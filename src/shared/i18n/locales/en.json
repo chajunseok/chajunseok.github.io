@@ -19,7 +19,7 @@
   },
   "home": {
     "greeting": "Hi, I'm",
-    "role": "A frontend developer driven by challenge and growth.",
+    "role": "A frontend developer building admin consoles and dashboards for financial IT software.",
     "ctaProjects": "View projects",
     "ctaContact": "Get in touch",
     "about": "About",
@@ -40,7 +40,7 @@
   },
   "project": {
     "eyebrow": "WORKS",
-    "description": "Projects I planned, built, and shipped. Open a card to see my role and troubleshooting.",
+    "description": "Work and personal projects. Open a card to see my role and troubleshooting.",
     "tech": "Tech stack",
     "back": "All projects",
     "demo": "Live demo",
