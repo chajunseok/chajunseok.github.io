@@ -20,6 +20,13 @@ export function ProfileTimeline() {
               <p className="text-muted-foreground font-mono text-xs">{education.period}</p>
               <p className="mt-1 font-semibold">{education.school}</p>
               <p className="text-muted-foreground mt-0.5 text-sm">{education.department}</p>
+              {education.highlights && (
+                <ul className="text-muted-foreground mt-2 list-disc space-y-1 pl-4 text-sm">
+                  {education.highlights.map((highlight) => (
+                    <li key={highlight}>{highlight}</li>
+                  ))}
+                </ul>
+              )}
             </Reveal>
           </li>
         ))}

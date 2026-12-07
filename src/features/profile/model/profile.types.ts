@@ -11,6 +11,8 @@ export interface Education {
   department: string;
   /** YYYY.MM ~ YYYY.MM */
   period: string;
+  /** 경력 항목의 주요 성과 */
+  highlights?: string[];
 }
 
 export interface Award {

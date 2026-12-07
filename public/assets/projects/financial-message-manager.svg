@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="금융 전문 관리 · 시뮬레이터">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171a2b"/>
+      <stop offset="1" stop-color="#0e1017"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g)"/>
+  <g stroke="#2a2f45" stroke-width="2" fill="none">
+    <rect x="80" y="90" width="1040" height="190" rx="16"/>
+    <rect x="80" y="310" width="1040" height="275" rx="16"/>
+  </g>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="26">
+    <text x="115" y="150" fill="#8b7cf6">MTI</text><text x="215" y="150" fill="#eef0f7">0100</text>
+    <text x="115" y="195" fill="#8b7cf6">BITMAP</text><text x="265" y="195" fill="#33d6f5">7234 0541 08E1 8000</text>
+    <text x="115" y="240" fill="#8b7cf6">DE 2</text><text x="215" y="240" fill="#eef0f7">16 4321 **** **** 8765</text>
+  </g>
+  <g fill="#33d6f5"><rect x="780" y="130" width="22" height="22" rx="4"/><rect x="812" y="130" width="22" height="22" rx="4" fill-opacity=".3"/><rect x="844" y="130" width="22" height="22" rx="4"/><rect x="876" y="130" width="22" height="22" rx="4"/><rect x="908" y="130" width="22" height="22" rx="4" fill-opacity=".3"/><rect x="940" y="130" width="22" height="22" rx="4"/><rect x="972" y="130" width="22" height="22" rx="4" fill-opacity=".3"/><rect x="1004" y="130" width="22" height="22" rx="4"/></g>
+  <text x="110" y="400" font-family="Pretendard, system-ui, sans-serif" font-size="30" font-weight="800" fill="#eef0f7">금융 전문(ISO 8583) 관리 · 시뮬레이터</text>
+  <text x="110" y="440" font-family="Pretendard, system-ui, sans-serif" font-size="18" fill="#9aa0b4">전문 등록 · 매핑 · 배포 · 마스킹 · 전문 조립</text>
+</svg>
