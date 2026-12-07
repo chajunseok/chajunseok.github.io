@@ -7,7 +7,7 @@ export default function ContactPage() {
 
   return (
     <>
-      <SectionHeading as="h1" eyebrow="CONTACT" title={t('nav.contact')} description={t('contact.description')} />
+      <SectionHeading as="h1" title={t('nav.contact')} description={t('contact.description')} />
       <ContactList />
     </>
   );

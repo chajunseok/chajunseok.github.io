@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { playgroundPath } from '@/configs/navigation';
-import { Badge, SpotlightCard, Tabs, TabsContent, TabsList, TabsTrigger } from '@/shared/ui';
+import { Badge, Card, Tabs, TabsContent, TabsList, TabsTrigger } from '@/shared/ui';
 import { DEMO_CATEGORIES, demos } from '../model/demos';
 
 export function DemoGrid() {
@@ -23,7 +23,7 @@ export function DemoGrid() {
               .filter((demo) => demo.category === category)
               .map((demo) => (
                 <li key={demo.id}>
-                  <SpotlightCard className="h-full">
+                  <Card className="group hover:border-foreground/30 focus-within:border-foreground/50 h-full transition-colors">
                     <Link to={playgroundPath(demo.id)} className="flex h-full flex-col p-5 focus-visible:outline-none">
                       <div
                         aria-hidden
@@ -41,7 +41,7 @@ export function DemoGrid() {
                         ))}
                       </ul>
                     </Link>
-                  </SpotlightCard>
+                  </Card>
                 </li>
               ))}
           </ul>

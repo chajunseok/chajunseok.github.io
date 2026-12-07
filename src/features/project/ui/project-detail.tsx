@@ -7,14 +7,18 @@ import { logEvent } from '@/shared/analytics';
 import { Badge, Button, GithubIcon, Reveal } from '@/shared/ui';
 import type { Project } from '../model/project.types';
 
+/** 이력서처럼 왼쪽에 항목 이름, 오른쪽에 내용을 두는 한 줄. */
 function DetailSection({ id, title, children }: { id: string; title: string; children: ReactNode }) {
   return (
     <Reveal>
-      <section aria-labelledby={id} className="border-border border-t py-12">
-        <h2 id={id} className="mb-6 text-2xl font-bold tracking-tight">
+      <section
+        aria-labelledby={id}
+        className="border-border grid gap-4 border-t py-10 md:grid-cols-[7rem_1fr] md:gap-8"
+      >
+        <h2 id={id} className="text-muted-foreground text-sm font-semibold">
           {title}
         </h2>
-        {children}
+        <div className="min-w-0">{children}</div>
       </section>
     </Reveal>
   );
@@ -50,7 +54,7 @@ export function ProjectDetail({ project }: { project: Project }) {
   const trackClick = (type: 'demo' | 'github') => logEvent('Project', 'click', `${type} - ${project.title}`);
 
   return (
-    <article className="mx-auto max-w-3xl">
+    <article>
       <Link
         to={toPath('projects')}
         className="text-muted-foreground hover:text-foreground inline-flex items-center gap-2 text-sm"
@@ -60,8 +64,7 @@ export function ProjectDetail({ project }: { project: Project }) {
       </Link>
 
       <header className="mt-6">
-        <p className="text-primary font-mono text-sm tracking-widest">{t('project.eyebrow')}</p>
-        <h1 className="mt-2 text-3xl font-bold tracking-tight md:text-5xl">{project.title}</h1>
+        <h1 className="text-3xl font-bold tracking-tight md:text-4xl">{project.title}</h1>
         <p className="text-muted-foreground mt-4 text-lg leading-relaxed">{project.description}</p>
 
         <dl className="mt-6 grid gap-4 text-sm sm:grid-cols-3">
@@ -111,29 +114,28 @@ export function ProjectDetail({ project }: { project: Project }) {
         alt=""
         width={1200}
         height={675}
-        className="border-border bg-muted mt-12 mb-12 aspect-video w-full rounded-2xl border object-contain"
+        className="border-border bg-muted mt-10 mb-4 aspect-video w-full rounded-lg border object-contain"
       />
-
-      <DetailSection id="tech" title={t('project.tech')}>
-        <ul aria-label={t('project.tech')} className="flex flex-wrap gap-1.5">
-          {project.tech.map((tech) => (
-            <li key={tech}>
-              <Badge variant="accent">{tech}</Badge>
-            </li>
-          ))}
-        </ul>
-      </DetailSection>
 
       <DetailSection id="overview" title={t('project.overview')}>
         <Paragraphs items={project.overview} />
       </DetailSection>
 
-      <DetailSection id="features" title={t('project.features')}>
-        <BulletList items={project.features} />
-      </DetailSection>
+      {project.roles.length > 0 && (
+        <DetailSection id="roles" title={t('project.roles')}>
+          <BulletList items={project.roles} />
+        </DetailSection>
+      )}
 
-      <DetailSection id="tech-reasons" title={t('project.techReasons')}>
-        <dl className="space-y-6">
+      <DetailSection id="tech" title={t('project.tech')}>
+        <ul aria-label={t('project.tech')} className="flex flex-wrap gap-1.5">
+          {project.tech.map((tech) => (
+            <li key={tech}>
+              <Badge>{tech}</Badge>
+            </li>
+          ))}
+        </ul>
+        <dl className="mt-8 space-y-6">
           {Object.entries(project.techReasons).map(([tech, reason]) => (
             <div key={tech}>
               <dt className="font-semibold">{tech}</dt>
@@ -143,17 +145,15 @@ export function ProjectDetail({ project }: { project: Project }) {
         </dl>
       </DetailSection>
 
-      {project.roles.length > 0 && (
-        <DetailSection id="roles" title={t('project.roles')}>
-          <BulletList items={project.roles} />
-        </DetailSection>
-      )}
+      <DetailSection id="features" title={t('project.features')}>
+        <BulletList items={project.features} />
+      </DetailSection>
 
       <DetailSection id="troubleshooting" title={t('project.troubleshooting')}>
         <div className="space-y-6">
           {project.troubleshooting.map((item) => (
-            <div key={item.issue} className="border-border bg-card rounded-2xl border p-6">
-              <h3 className="text-xl font-bold tracking-tight">{item.issue}</h3>
+            <div key={item.issue} className="border-border bg-card rounded-lg border p-6">
+              <h3 className="text-lg font-semibold tracking-tight">{item.issue}</h3>
               <dl className="mt-4 space-y-4 text-sm leading-relaxed">
                 <div>
                   <dt className="text-destructive font-mono text-xs tracking-widest">{t('project.problem')}</dt>

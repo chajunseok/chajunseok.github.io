@@ -5,5 +5,5 @@ export { buttonVariants } from './button-variants';
 export { GithubIcon } from './icons';
 export { Reveal } from './reveal';
 export { SectionHeading } from './section-heading';
-export { SpotlightCard } from './spotlight-card';
+export { Card } from './card';
 export { Tabs, TabsContent, TabsList, TabsTrigger } from './tabs';

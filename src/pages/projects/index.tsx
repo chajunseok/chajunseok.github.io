@@ -7,12 +7,7 @@ export default function ProjectsPage() {
 
   return (
     <>
-      <SectionHeading
-        as="h1"
-        eyebrow={t('project.eyebrow')}
-        title={t('nav.projects')}
-        description={t('project.description')}
-      />
+      <SectionHeading as="h1" title={t('nav.projects')} description={t('project.description')} />
       <ProjectGrid />
     </>
   );

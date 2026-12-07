@@ -1,6 +1,6 @@
 {
   "app": {
-    "title": "차준석 | 프론트엔드 개발자",
+    "title": "차준석 | 웹 개발자",
     "name": "차준석"
   },
   "nav": {
@@ -18,16 +18,15 @@
     "loadFailed": "화면을 불러오지 못했습니다. 새로고침해 주세요."
   },
   "home": {
-    "greeting": "안녕하세요, 저는",
-    "role": "도전과 성장으로 나아가는 프론트엔드 개발자입니다.",
-    "ctaProjects": "프로젝트 보기",
-    "ctaContact": "연락하기",
+    "role": "프론트엔드에서 시작해 백엔드 API까지 직접 만드는, 풀스택에 가까운 웹 개발자입니다.",
     "about": "소개",
     "skills": "기술 스택",
-    "skillsDescription": "프론트엔드·백엔드·AI·도구별로 주로 다루는 기술과 숙련도입니다.",
+    "skillsDescription": "분야별로 주로 쓰는 기술과 실제로 어디에 썼는지 정리했습니다.",
     "journey": "걸어온 길",
     "experience": "경력 · 학력",
-    "awards": "수상"
+    "awards": "수상",
+    "featured": "대표 프로젝트",
+    "allProjects": "전체 프로젝트 보기"
   },
   "skill": {
     "label": "기술 분류",
@@ -39,19 +38,17 @@
     }
   },
   "project": {
-    "eyebrow": "WORKS",
-    "description": "기획부터 배포까지 직접 만든 프로젝트입니다. 카드를 눌러 역할과 트러블슈팅을 확인하세요.",
-    "tech": "사용 기술",
+    "description": "회사와 개인 프로젝트를 모았습니다. 항목을 누르면 맡은 역할과 트러블슈팅을 볼 수 있습니다.",
+    "tech": "기술",
     "back": "프로젝트 목록",
     "demo": "데모 보기",
     "github": "GitHub",
     "period": "기간",
     "team": "팀 구성",
     "type": "형태",
-    "overview": "개요",
+    "overview": "무엇을",
     "features": "주요 기능",
-    "techReasons": "기술 선정 이유",
-    "roles": "담당 역할",
+    "roles": "내가 한 일",
     "troubleshooting": "트러블슈팅",
     "problem": "PROBLEM",
     "solution": "SOLUTION",
@@ -71,5 +68,8 @@
     "copy": "이메일 복사",
     "copied": "이메일을 복사했습니다.",
     "copyFailed": "복사하지 못했습니다. 주소를 직접 선택해 주세요."
+  },
+  "layout": {
+    "tagline": "디리아에서 금융 IT 솔루션의 관리 콘솔과 모니터링 대시보드를 만듭니다."
   }
 }

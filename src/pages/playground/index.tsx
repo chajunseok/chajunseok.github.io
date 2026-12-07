@@ -7,7 +7,7 @@ export default function PlaygroundPage() {
 
   return (
     <>
-      <SectionHeading as="h1" eyebrow={t('eyebrow')} title={t('title')} description={t('description')} />
+      <SectionHeading as="h1" title={t('title')} description={t('description')} />
       <DemoGrid />
     </>
   );

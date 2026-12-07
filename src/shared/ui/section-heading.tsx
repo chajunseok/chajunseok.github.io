@@ -9,9 +9,9 @@ type SectionHeadingProps = {
 
 export function SectionHeading({ title, eyebrow, description, id, as: Heading = 'h2' }: SectionHeadingProps) {
   return (
-    <header className="mb-10">
+    <header className="mb-8">
       {eyebrow && <p className="text-primary font-mono text-sm tracking-widest">{eyebrow}</p>}
-      <Heading id={id} className="mt-2 text-3xl font-bold tracking-tight md:text-5xl">
+      <Heading id={id} className="text-2xl font-bold tracking-tight md:text-3xl">
         {title}
       </Heading>
       {description && <p className="text-muted-foreground mt-4 max-w-2xl">{description}</p>}

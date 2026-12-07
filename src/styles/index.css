@@ -22,44 +22,24 @@
 
 :root {
   color-scheme: dark;
-  --background: 230 25% 7%;
-  --foreground: 220 20% 94%;
-  --card: 230 22% 11%;
-  --muted: 230 18% 16%;
-  --muted-foreground: 220 12% 66%;
-  --primary: 250 90% 70%;
-  --primary-foreground: 230 25% 7%;
-  --accent: 190 90% 60%;
-  --destructive: 0 80% 68%;
-  --border: 230 16% 20%;
-}
-
-/* 포인터 위치(usePointerSpotlight가 쓰는 CSS 변수)를 중심으로 번지는 빛 */
-@utility spotlight {
-  background: radial-gradient(
-    600px circle at var(--pointer-x, 50%) var(--pointer-y, -20%),
-    hsl(var(--primary) / 0.12),
-    transparent 60%
-  );
+  --background: 0 0% 7%;
+  --foreground: 40 12% 90%;
+  --card: 0 0% 9%;
+  --muted: 0 0% 13%;
+  --muted-foreground: 0 0% 60%;
+  --primary: 150 35% 58%;
+  --primary-foreground: 0 0% 7%;
+  --accent: 150 35% 58%;
+  --destructive: 0 70% 64%;
+  --border: 0 0% 17%;
 }
 
 body {
   @apply bg-background text-foreground font-sans antialiased;
 }
 
-/* 은은한 grain 질감 */
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  opacity: 0.035;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
-
 ::selection {
-  background: hsl(var(--primary) / 0.35);
+  background: hsl(var(--primary) / 0.3);
 }
 
 @media (prefers-reduced-motion: reduce) {
