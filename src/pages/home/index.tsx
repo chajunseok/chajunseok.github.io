@@ -10,15 +10,15 @@ export default function HomePage() {
     <>
       <ProfileHero />
       <section aria-labelledby="about" className="py-20">
-        <SectionHeading id="about" eyebrow="01" title={t('home.about')} />
+        <SectionHeading id="about" title={t('home.about')} />
         <ProfileAbout />
       </section>
       <section aria-labelledby="skills" className="py-20">
-        <SectionHeading id="skills" eyebrow="02" title={t('home.skills')} description={t('home.skillsDescription')} />
+        <SectionHeading id="skills" title={t('home.skills')} description={t('home.skillsDescription')} />
         <SkillBoard />
       </section>
       <section aria-labelledby="journey" className="py-20">
-        <SectionHeading id="journey" eyebrow="03" title={t('home.journey')} />
+        <SectionHeading id="journey" title={t('home.journey')} />
         <ProfileTimeline />
       </section>
     </>

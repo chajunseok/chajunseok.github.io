@@ -18,13 +18,12 @@
     "loadFailed": "Couldn't load this page. Please refresh."
   },
   "home": {
-    "greeting": "Hi, I'm",
     "role": "A frontend developer building admin consoles and dashboards for financial IT software.",
     "ctaProjects": "View projects",
     "ctaContact": "Get in touch",
     "about": "About",
     "skills": "Skills",
-    "skillsDescription": "What I work with across frontend, backend, AI, and tooling, and how deep I go.",
+    "skillsDescription": "The tools I use most, by area, and what I actually used them for.",
     "journey": "Journey",
     "experience": "Experience · Education",
     "awards": "Awards"
@@ -39,8 +38,7 @@
     }
   },
   "project": {
-    "eyebrow": "WORKS",
-    "description": "Work and personal projects. Open a card to see my role and troubleshooting.",
+    "description": "Work and personal projects. Open one to see my role and troubleshooting.",
     "tech": "Tech stack",
     "back": "All projects",
     "demo": "Live demo",

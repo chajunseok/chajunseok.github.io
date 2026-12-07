@@ -60,8 +60,7 @@ export function ProjectDetail({ project }: { project: Project }) {
       </Link>
 
       <header className="mt-6">
-        <p className="text-primary font-mono text-sm tracking-widest">{t('project.eyebrow')}</p>
-        <h1 className="mt-2 text-3xl font-bold tracking-tight md:text-5xl">{project.title}</h1>
+        <h1 className="text-3xl font-bold tracking-tight md:text-5xl">{project.title}</h1>
         <p className="text-muted-foreground mt-4 text-lg leading-relaxed">{project.description}</p>
 
         <dl className="mt-6 grid gap-4 text-sm sm:grid-cols-3">

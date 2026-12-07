@@ -2,7 +2,7 @@ import { useState, type ComponentType, type SVGProps } from 'react';
 import { Check, Copy, ExternalLink, Mail, Phone } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { logEvent } from '@/shared/analytics';
-import { Button, GithubIcon, SpotlightCard } from '@/shared/ui';
+import { Button, GithubIcon, Card } from '@/shared/ui';
 import { cn } from '@/shared/utils/cn';
 import { copyText } from '@/shared/utils/copy-text';
 import { contacts } from '../model/profile';
@@ -35,7 +35,7 @@ export function ContactList() {
           const externalProps = external ? { target: '_blank', rel: 'noopener noreferrer' } : {};
           return (
             <li key={contact.kind}>
-              <SpotlightCard className="flex h-full flex-col gap-4 p-6">
+              <Card className="flex h-full flex-col gap-4 p-6">
                 <Icon className={cn('size-6', contact.kind === 'email' && 'text-primary')} />
                 <div>
                   <p className="text-muted-foreground text-xs font-medium">{t(`contact.kind.${contact.kind}`)}</p>
@@ -65,7 +65,7 @@ export function ContactList() {
                     </a>
                   </Button>
                 )}
-              </SpotlightCard>
+              </Card>
             </li>
           );
         })}

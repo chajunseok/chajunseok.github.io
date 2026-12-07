@@ -1,8 +1,8 @@
-import { m } from 'motion/react';
 import { useTranslation } from 'react-i18next';
-import { SpotlightCard, Tabs, TabsContent, TabsList, TabsTrigger } from '@/shared/ui';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/shared/ui';
 import { skillGroups } from '../model/skills';
 
+/** 분류 탭 아래에 기술 이름과 실제로 쓴 방식을 한 줄씩 나열한다. */
 export function SkillBoard() {
   const { t } = useTranslation();
 
@@ -17,35 +17,14 @@ export function SkillBoard() {
       </TabsList>
       {skillGroups.map((group) => (
         <TabsContent key={group.id} value={group.id}>
-          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <dl className="divide-border border-border divide-y border-y">
             {group.skills.map((skill) => (
-              <li key={skill.name}>
-                <SpotlightCard className="p-5">
-                  <div className="flex items-baseline justify-between">
-                    <span className="font-semibold">{skill.name}</span>
-                    <span className="text-muted-foreground font-mono text-sm">{skill.level}</span>
-                  </div>
-                  <div
-                    role="meter"
-                    aria-label={skill.name}
-                    aria-valuenow={skill.level}
-                    aria-valuemin={0}
-                    aria-valuemax={100}
-                    className="bg-muted mt-3 h-1.5 overflow-hidden rounded-full"
-                  >
-                    <m.div
-                      className="from-primary to-accent h-full origin-left rounded-full bg-gradient-to-r"
-                      initial={{ scaleX: 0 }}
-                      whileInView={{ scaleX: skill.level / 100 }}
-                      viewport={{ once: true }}
-                      transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-                    />
-                  </div>
-                  <p className="text-muted-foreground mt-3 text-sm">{skill.description}</p>
-                </SpotlightCard>
-              </li>
+              <div key={skill.name} className="grid gap-1 py-4 sm:grid-cols-[14rem_1fr] sm:gap-6">
+                <dt className="font-semibold">{skill.name}</dt>
+                <dd className="text-muted-foreground text-sm leading-relaxed">{skill.description}</dd>
+              </div>
             ))}
-          </ul>
+          </dl>
         </TabsContent>
       ))}
     </Tabs>
