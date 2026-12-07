@@ -23,6 +23,16 @@ export const educations: Education[] = [
   { school: '한국항공대학교', department: '미디어통신 연구실 학부연구생', period: '2022.11 ~ 2023.01' },
   { school: '삼성 청년 SW 아카데미', department: '10기 수료', period: '2023.07 ~ 2024.06' },
   { school: '스타트업 베딩홈', department: '웹사이트 제작 외주', period: '2024.07 ~ 2025.02' },
+  {
+    school: '디리아',
+    department: '솔루션사업부 웹 개발 (프론트엔드 · 백엔드) · 금융 IT 솔루션',
+    period: '2025.06 ~ 현재',
+    highlights: [
+      '카드사 운영 콘솔 3종(관리 콘솔·모니터링·전문 관리) UI 전면 개편을 먼저 제안해 수행, ISO 8583 전문 기능 개발',
+      '관리 콘솔 차세대 버전 신규 개발: 담당 화면 28개를 기한보다 2주 일찍 완료',
+      '보험사 웹 POC 4건과 금융권 고객사 기술지원, 사내 CI/CD 구축과 AI 코딩 스킬 공유',
+    ],
+  },
 ];
 
 export const awards: Award[] = [
