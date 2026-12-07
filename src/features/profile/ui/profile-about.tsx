@@ -8,7 +8,7 @@ export function ProfileAbout() {
   const [lead, ...rest] = profile.description.split('\n');
 
   return (
-    <div className="grid items-start gap-10 md:grid-cols-2">
+    <div className="grid gap-8">
       <Reveal>
         <p className="text-lg leading-relaxed">{lead}</p>
         <p className="text-muted-foreground mt-4 leading-relaxed whitespace-pre-line">{rest.join('\n').trim()}</p>

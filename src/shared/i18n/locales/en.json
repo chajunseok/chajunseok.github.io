@@ -19,14 +19,14 @@
   },
   "home": {
     "role": "A web developer who started in frontend and now builds the backend APIs too.",
-    "ctaProjects": "View projects",
-    "ctaContact": "Get in touch",
     "about": "About",
     "skills": "Skills",
     "skillsDescription": "The tools I use most, by area, and what I actually used them for.",
     "journey": "Journey",
     "experience": "Experience · Education",
-    "awards": "Awards"
+    "awards": "Awards",
+    "featured": "Selected projects",
+    "allProjects": "View all projects"
   },
   "skill": {
     "label": "Skill categories",
@@ -39,17 +39,16 @@
   },
   "project": {
     "description": "Work and personal projects. Open one to see my role and troubleshooting.",
-    "tech": "Tech stack",
+    "tech": "Tech",
     "back": "All projects",
     "demo": "Live demo",
     "github": "GitHub",
     "period": "Period",
     "team": "Team",
     "type": "Type",
-    "overview": "Overview",
+    "overview": "What",
     "features": "Key features",
-    "techReasons": "Why this stack",
-    "roles": "My role",
+    "roles": "What I did",
     "troubleshooting": "Troubleshooting",
     "problem": "PROBLEM",
     "solution": "SOLUTION",
@@ -69,5 +68,8 @@
     "copy": "Copy email",
     "copied": "Email copied.",
     "copyFailed": "Couldn't copy. Please select the address manually."
+  },
+  "layout": {
+    "tagline": "I build admin consoles and monitoring dashboards for financial IT software."
   }
 }
