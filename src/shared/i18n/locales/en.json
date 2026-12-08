@@ -18,7 +18,7 @@
     "loadFailed": "Couldn't load this page. Please refresh."
   },
   "home": {
-    "role": "A web developer who started in frontend and now builds the backend APIs too.",
+    "role": "Web developer building financial IT software",
     "about": "About",
     "skills": "Skills",
     "skillsDescription": "The tools I use most, by area, and what I actually used them for.",
@@ -70,6 +70,6 @@
     "copyFailed": "Couldn't copy. Please select the address manually."
   },
   "layout": {
-    "tagline": "I build admin consoles and monitoring dashboards for financial IT software."
+    "tagline": "I build admin consoles and monitoring dashboards at a financial IT company."
   }
 }
