@@ -10,9 +10,9 @@ export const profile: Profile = {
   name: '차준석',
   birthDate: '1998.04.01',
   tags: ['Frontend-Developer', 'React.js', 'Vue.js'],
-  description: `화면은 React·TypeScript로 만들고, 맡은 화면의 API는 Spring Boot로 직접 구현합니다.
-요청받은 화면만 만들기보다 운영자가 실제로 불편해하는 지점을 먼저 찾아 시안으로 제안하는 편입니다.
-계층 규칙은 린트로, 공용 코드는 회귀 테스트로 지켜 여러 명이 함께 작업해도 구조가 흐트러지지 않게 합니다.`,
+  description: `1년 반 차 웹 개발자로, 디리아에서 금융 IT 솔루션의 운영 화면을 만들고 있습니다.
+화면과 그 화면의 API를 함께 맡아, 프론트와 백엔드 사이에서 일이 끊기지 않게 하는 것을 좋아합니다.
+요청받은 화면보다 운영자가 실제로 불편해하는 지점을 먼저 찾아 제안하는 편입니다.`,
 };
 
 export const educations: Education[] = [
