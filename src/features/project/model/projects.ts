@@ -678,7 +678,7 @@ export const projects: Project[] = [
     id: 'potless',
     title: 'POTLESS',
     serviceType: '웹서비스 + 앱서비스',
-    period: '2023.03 - 2023.06 (14주)',
+    period: '2024.03 - 2024.06 (14주)',
     team: '7명 (웹 프론트엔드 2명, 앱 프론트엔드 1명, 백엔드 4명)',
     organization: '삼성 청년 SW 아카데미 자율 프로젝트',
     description:
@@ -899,7 +899,7 @@ export const projects: Project[] = [
     id: 'tiso',
     title: 'TISO',
     serviceType: '모바일 앱',
-    period: '2023.02 - 2023.04 (7주)',
+    period: '2024.02 - 2024.04 (7주)',
     team: '6명 (프론트엔드 3명, 백엔드 3명)',
     organization: '삼성 청년 SW 아카데미 특화 프로젝트',
     description:
