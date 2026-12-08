@@ -23,7 +23,7 @@ export interface Award {
   subtitle: string;
 }
 
-export type ContactKind = 'email' | 'github' | 'phone';
+export type ContactKind = 'email' | 'github';
 
 export interface Contact {
   kind: ContactKind;

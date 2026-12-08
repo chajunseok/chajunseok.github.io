@@ -46,6 +46,7 @@
     "period": "기간",
     "team": "팀 구성",
     "type": "형태",
+    "highlights": "핵심 요약",
     "overview": "무엇을",
     "features": "주요 기능",
     "roles": "내가 한 일",
@@ -58,12 +59,10 @@
     "description": "채용·협업 제안 모두 환영합니다. 편한 채널로 연락 주세요.",
     "kind": {
       "email": "이메일",
-      "github": "GitHub",
-      "phone": "전화"
+      "github": "GitHub"
     },
     "action": {
-      "github": "새 탭에서 열기",
-      "phone": "전화 걸기"
+      "github": "새 탭에서 열기"
     },
     "copy": "이메일 복사",
     "copied": "이메일을 복사했습니다.",
