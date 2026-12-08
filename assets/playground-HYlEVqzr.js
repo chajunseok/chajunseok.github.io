@@ -1,0 +1,1 @@
+import{Ct as e,l as t}from"./vendor-CUea5LOt.js";import{f as n}from"./shared-CCVHH2qb.js";import{n as r}from"./playground-BqCxOB6v.js";var i=e();function a(){let{t:e}=t(`playground`);return(0,i.jsxs)(i.Fragment,{children:[(0,i.jsx)(n,{as:`h1`,title:e(`title`),description:e(`description`)}),(0,i.jsx)(r,{})]})}export{a as default};

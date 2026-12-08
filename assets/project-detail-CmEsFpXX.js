@@ -1,0 +1,1 @@
+import{Ct as e,gt as t,xt as n}from"./vendor-CUea5LOt.js";import{S as r}from"./shared-CCVHH2qb.js";import{n as i,r as a}from"./index-HXJM4fkV.js";var o=e();function s(){let{projectId:e=``}=n(),s=a(e);return s?(0,o.jsx)(i,{project:s}):(0,o.jsx)(t,{to:r(`projects`),replace:!0})}export{s as default};

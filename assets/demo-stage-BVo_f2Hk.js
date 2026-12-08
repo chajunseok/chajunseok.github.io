@@ -1,0 +1,1 @@
+import{Ct as e}from"./vendor-CUea5LOt.js";import{_ as t}from"./shared-CCVHH2qb.js";var n=e();function r({className:e,...r}){return(0,n.jsx)(`div`,{className:t(`border-border bg-card/60 flex min-h-[400px] items-center justify-center rounded-2xl border p-8`,e),...r})}export{r as t};

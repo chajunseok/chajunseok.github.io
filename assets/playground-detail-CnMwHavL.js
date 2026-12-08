@@ -1,0 +1,1 @@
+import{Ct as e,gt as t,xt as n}from"./vendor-CUea5LOt.js";import{S as r}from"./shared-CCVHH2qb.js";import{r as i,t as a}from"./playground-BqCxOB6v.js";var o=e();function s(){let{demoId:e=``}=n(),s=i(e);return s?(0,o.jsx)(a,{demo:s}):(0,o.jsx)(t,{to:r(`playground`),replace:!0})}export{s as default};
