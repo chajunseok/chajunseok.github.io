@@ -82,6 +82,17 @@ export function ProjectDetail({ project }: { project: Project }) {
           ))}
         </dl>
 
+        {project.highlights && project.highlights.length > 0 && (
+          <section aria-labelledby="highlights" className="border-border bg-card mt-6 rounded-lg border p-5">
+            <h2 id="highlights" className="text-muted-foreground text-xs font-medium">
+              {t('project.highlights')}
+            </h2>
+            <div className="mt-3">
+              <BulletList items={project.highlights} />
+            </div>
+          </section>
+        )}
+
         {(project.demoUrl || project.githubUrl) && (
           <div className="mt-6 flex flex-wrap gap-3">
             {project.demoUrl && (

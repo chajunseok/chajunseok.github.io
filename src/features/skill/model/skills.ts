@@ -8,7 +8,7 @@ export const skillGroups: SkillGroup[] = [
       {
         name: 'React',
         level: 90,
-        description: 'React 19 · MDI 탭 셸과 계층형 아키텍처 설계, 190여 화면 규모의 관리 콘솔 전환 주도',
+        description: 'React 19 · MDI 탭 셸과 계층형 아키텍처 설계, 관리 콘솔 재구축 참여(담당 화면 28개)',
       },
       {
         name: 'TypeScript',

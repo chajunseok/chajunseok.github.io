@@ -1,5 +1,5 @@
 import { useState, type ComponentType, type SVGProps } from 'react';
-import { Check, Copy, ExternalLink, Mail, Phone } from 'lucide-react';
+import { Check, Copy, ExternalLink, Mail } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { logEvent } from '@/shared/analytics';
 import { Button, GithubIcon, Card } from '@/shared/ui';
@@ -11,7 +11,6 @@ import type { ContactKind } from '../model/profile.types';
 const ICONS: Record<ContactKind, ComponentType<SVGProps<SVGSVGElement>>> = {
   email: Mail,
   github: GithubIcon,
-  phone: Phone,
 };
 
 type CopyState = 'idle' | 'copied' | 'failed';
@@ -28,7 +27,7 @@ export function ContactList() {
 
   return (
     <div>
-      <ul className="grid gap-5 md:grid-cols-3">
+      <ul className="grid gap-5 md:grid-cols-2">
         {contacts.map((contact) => {
           const Icon = ICONS[contact.kind];
           const external = contact.kind === 'github';

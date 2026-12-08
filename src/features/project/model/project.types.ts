@@ -13,6 +13,8 @@ export interface Project {
   team: string;
   organization: string;
   description: string;
+  /** 상세 상단에 보여 줄 핵심 요약(3줄 내외) */
+  highlights?: string[];
   overview: string[];
   tech: string[];
   /** public/ 기준 경로 */

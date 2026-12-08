@@ -46,6 +46,7 @@
     "period": "Period",
     "team": "Team",
     "type": "Type",
+    "highlights": "At a glance",
     "overview": "What",
     "features": "Key features",
     "roles": "What I did",
@@ -58,12 +59,10 @@
     "description": "Open to job offers and collaboration. Reach out through any channel.",
     "kind": {
       "email": "Email",
-      "github": "GitHub",
-      "phone": "Phone"
+      "github": "GitHub"
     },
     "action": {
-      "github": "Open in new tab",
-      "phone": "Call"
+      "github": "Open in new tab"
     },
     "copy": "Copy email",
     "copied": "Email copied.",
