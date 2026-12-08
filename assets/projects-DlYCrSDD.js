@@ -1,0 +1,1 @@
+import{l as e,wt as t}from"./vendor-BZQx2f1e.js";import{f as n}from"./shared-DyhXeW8P.js";import{t as r}from"./index-iU553eRo.js";var i=t();function a(){let{t}=e();return(0,i.jsxs)(i.Fragment,{children:[(0,i.jsx)(n,{as:`h1`,title:t(`nav.projects`),description:t(`project.description`)}),(0,i.jsx)(r,{})]})}export{a as default};
